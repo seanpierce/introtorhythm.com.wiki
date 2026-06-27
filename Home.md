@@ -2,7 +2,7 @@ I'm documenting processes and procedures here so that I remember what the heck t
 
 ## Sections
 
-* [](Server Versions and Details)
+* [https://github.com/seanpierce/introtorhythm.com/wiki/Server-Versions-and-Details](Server Versions and Details)
 * [Services](https://github.com/seanpierce/introtorhythm.com/wiki/Services)
 * [](Configs)
 * [](Environment Variable Management)
