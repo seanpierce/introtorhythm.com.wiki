@@ -1,5 +1,3 @@
-# Scheduled Pre-Recorded Show Playback
-
 ## Overview
 
 The pre-recorded show scheduler allows a scheduled audio file to temporarily replace the live stream by launching a dedicated `ezstream` process.
