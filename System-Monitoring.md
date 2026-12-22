@@ -1,5 +1,3 @@
-# System Monitoring
-
 Introduced in Intro to Rhythm **v1.4.0**, the System Monitor provides live server performance metrics directly on the Django administration dashboard. It uses [SysMon](https://github.com/seanpierce/sysmon), a standalone Python system monitoring utility, and integrates with the existing Django Unfold interface.
 
 ## Features
